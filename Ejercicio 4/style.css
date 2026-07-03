@@ -1,0 +1,31 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#ffffff;
+    padding:40px;
+}
+
+.galeria{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.galeria img{
+    width:180px;
+    height:180px;
+    border-radius:5px;
+    object-fit:cover;
+    box-shadow:0 2px 6px rgba(0,0,0,.3);
+    transition:.3s;
+}
+
+.galeria img:hover{
+    transform:scale(1.05);
+}

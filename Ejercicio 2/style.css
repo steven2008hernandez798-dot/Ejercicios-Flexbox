@@ -1,0 +1,33 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial;
+    display:flex;
+    justify-content:center;
+    margin-top:60px;
+}
+
+.menu-vertical{
+    width:350px;
+}
+
+.item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#e5e5e5;
+    padding:18px;
+    margin-bottom:3px;
+}
+
+.item a{
+    text-decoration:none;
+    background:white;
+    color:black;
+    padding:6px 12px;
+    border:1px solid gray;
+}
